@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OROUJER — Promo Instagram Reel</title>
+  <meta name="description" content="Promo vidéo Instagram pour OROUJER Snack House.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800;9..144,900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --burgundy:#641E16; --tomato:#E94B35; --gold:#FFB52E; --cream:#FFF8ED; --choco:#241A17; --orange:#F28C38;
+      --font-display:'Fraunces', Georgia, serif; --font-body:'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%;background:#120d0b;font-family:var(--font-body);color:var(--cream);overflow:hidden}
+    body{display:grid;place-items:center;padding:18px}
+    .stage-wrap{width:min(56.25vh, 430px);aspect-ratio:9/16;position:relative}
+    .reel{
+      position:absolute;inset:0;border-radius:28px;overflow:hidden;background:var(--choco);
+      box-shadow:0 30px 90px rgba(0,0,0,.45), 0 0 0 1px rgba(255,181,46,.18);
+      isolation:isolate;cursor:pointer;
+    }
+    .scene{
+      position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:42px 28px 54px;
+      opacity:0;transform:scale(1.04);transition:opacity .8s ease, transform 1.1s cubic-bezier(.22,1,.36,1);
+      pointer-events:none;
+    }
+    .scene.active{opacity:1;transform:scale(1);pointer-events:auto}
+    .scene .bg{
+      position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.9) brightness(.62) contrast(1.02);
+      transform:scale(1.08);transition:transform 5.5s ease;
+    }
+    .scene.active .bg{transform:scale(1)}
+    .scene::before{
+      content:'';position:absolute;inset:0;z-index:1;
+      background:
+        radial-gradient(circle at 75% 20%, rgba(255,181,46,.22), transparent 30%),
+        radial-gradient(circle at 20% 15%, rgba(233,75,53,.22), transparent 28%),
+        linear-gradient(180deg, rgba(36,26,23,.18) 0%, rgba(36,26,23,.18) 28%, rgba(36,26,23,.72) 62%, rgba(36,26,23,.94) 100%);
+    }
+    .grain{
+      position:absolute;inset:-30%;z-index:2;opacity:.08;pointer-events:none;
+      background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E");
+      mix-blend-mode:overlay;
+    }
+    .content{position:relative;z-index:3}
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:10px;font-size:11px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;
+      color:var(--gold);margin-bottom:16px;
+    }
+    .eyebrow::before{content:'';width:28px;height:2px;border-radius:3px;background:var(--tomato)}
+    h1,h2{font-family:var(--font-display);line-height:.95;letter-spacing:-.02em}
+    h1{font-size:clamp(44px,8.2vw,62px);margin-bottom:14px}
+    h2{font-size:clamp(38px,7.4vw,54px);margin-bottom:14px}
+    .gold{color:var(--gold)}
+    .lead{font-size:15px;line-height:1.75;color:rgba(255,248,237,.86);max-width:320px}
+    .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+    .pill{
+      padding:9px 14px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.04em;
+      background:rgba(255,248,237,.1);border:1px solid rgba(255,248,237,.16);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+    }
+    .pill.hot{background:rgba(233,75,53,.22);border-color:rgba(233,75,53,.42);color:#ffd3cd}
+    .pill.gold{background:rgba(255,181,46,.18);border-color:rgba(255,181,46,.42);color:var(--gold)}
+    .price-tag{
+      margin-top:20px;display:inline-flex;align-items:flex-end;gap:10px;
+      background:rgba(36,26,23,.58);border:1px solid rgba(255,181,46,.28);padding:14px 18px;border-radius:20px;
+      backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    }
+    .price-tag strong{font-family:var(--font-display);font-size:40px;line-height:1;color:var(--gold)}
+    .price-tag span{font-size:13px;color:rgba(255,248,237,.72);padding-bottom:6px;text-decoration:line-through}
+    .logo-mark{
+      width:84px;height:84px;border-radius:28px;display:grid;place-items:center;margin-bottom:26px;
+      background:linear-gradient(145deg, #7a2a1f, #4e1812);border:1.5px solid rgba(255,181,46,.55);
+      box-shadow:0 18px 40px rgba(0,0,0,.28);color:var(--gold);font-family:var(--font-display);font-size:46px;font-weight:900;
+    }
+    .brand-name{font-family:var(--font-display);font-size:20px;font-weight:800;letter-spacing:.16em;margin-top:18px;color:rgba(255,248,237,.92)}
+    .brand-sub{font-size:10px;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-top:6px}
+    .scene-intro{justify-content:center;align-items:flex-start;padding:48px 30px}
+    .scene-intro::before{
+      background:
+        radial-gradient(circle at 70% 30%, rgba(233,75,53,.34), transparent 28%),
+        radial-gradient(circle at 30% 70%, rgba(255,181,46,.18), transparent 30%),
+        linear-gradient(180deg, rgba(36,26,23,.28) 0%, rgba(36,26,23,.55) 55%, rgba(36,26,23,.88) 100%);
+    }
+    .intro-kicker{font-size:12px;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,248,237,.68);margin-bottom:18px}
+    .intro-line{width:64px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--tomato),var(--gold));margin:22px 0}
+    .swipe{position:absolute;right:28px;bottom:120px;z-index:4;display:flex;align-items:center;gap:10px;font-size:10px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,248,237,.58)}
+    .swipe span{display:block;width:30px;height:1px;background:rgba(255,248,237,.4)}
+    .cta-box{margin-top:22px;padding:18px 18px 16px;border-radius:22px;background:rgba(255,248,237,.08);border:1px solid rgba(255,248,237,.14);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+    .cta-row{display:flex;align-items:center;gap:12px;margin-bottom:10px;font-size:14px;font-weight:700}
+    .cta-row:last-child{margin-bottom:0}
+    .cta-icon{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex-shrink:0;background:rgba(255,181,46,.16);color:var(--gold)}
+    .cta-icon.wa{background:rgba(37,211,102,.18);color:#45e07a}
+    .cta-main{display:block;color:var(--cream)}
+    .cta-sub{display:block;font-size:11px;color:rgba(255,248,237,.62);font-weight:600;margin-top:2px}
+    .order-pill{margin-top:20px;display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;background:linear-gradient(135deg, #d84a36, #b93422);color:var(--cream);font-size:13px;font-weight:800;letter-spacing:.02em;box-shadow:0 14px 30px rgba(233,75,53,.28)}
+    .progress{position:absolute;top:14px;left:14px;right:14px;z-index:20;display:flex;gap:5px}
+    .bar{flex:1;height:3px;border-radius:99px;background:rgba(255,248,237,.22);overflow:hidden}
+    .bar i{display:block;height:100%;width:0%;background:var(--cream);border-radius:99px}
+    .bar.done i{width:100%}
+    .bar.active i{animation:fill linear forwards}
+    @keyframes fill{from{width:0%}to{width:100%}}
+    .top-badge{position:absolute;top:30px;right:18px;z-index:20;padding:8px 12px;border-radius:999px;font-size:9px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--cream);background:rgba(36,26,23,.42);border:1px solid rgba(255,248,237,.14);backdrop-filter:blur(8px)}
+    .hint{position:absolute;left:0;right:0;bottom:14px;z-index:20;text-align:center;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,248,237,.52)}
+    .controls{margin-top:16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+    .ctrl{appearance:none;border:1px solid rgba(255,248,237,.16);background:rgba(255,248,237,.06);color:var(--cream);padding:11px 16px;border-radius:999px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
+    .ctrl:hover{background:rgba(255,181,46,.14);border-color:rgba(255,181,46,.3);color:var(--gold)}
+    .note{margin-top:12px;text-align:center;font-size:12px;line-height:1.7;color:rgba(255,248,237,.62);max-width:430px}
+    .note strong{color:var(--gold)}
+    @media (max-height:760px){ body{padding:10px} .stage-wrap{width:min(52vh, 390px)} }
+  </style>
+</head>
+<body>
+  <div>
+    <div class="stage-wrap">
+      <div class="reel" id="reel" aria-label="OROUJER Instagram promo reel" role="button" tabindex="0">
+        <div class="progress" id="progress">
+          <div class="bar"><i></i></div><div class="bar"><i></i></div><div class="bar"><i></i></div>
+          <div class="bar"><i></i></div><div class="bar"><i></i></div><div class="bar"><i></i></div>
+        </div>
+        <div class="top-badge">OROUJER • CASABLANCA</div>
+
+        <section class="scene scene-intro active">
+          <img class="bg" src="images/hero-burger.jpg" alt="Burger signature Oroujer">
+          <div class="grain"></div>
+          <div class="content">
+            <div class="logo-mark">O</div>
+            <p class="intro-kicker">Snack House • Casablanca</p>
+            <h1>Le goût<br><span class="gold">qui fait</span><br>craquer.</h1>
+            <div class="intro-line"></div>
+            <p class="lead">Burgers juteux, tacos généreux, pizzas artisanales — préparés frais, servis avec passion.</p>
+            <div class="brand-name">OROUJER</div>
+            <div class="brand-sub">Snack House</div>
+          </div>
+          <div class="swipe"><span></span>Le site est prêt</div>
+        </section>
+
+        <section class="scene">
+          <img class="bg" src="images/burger-classic.jpg" alt="Burger classique Oroujer">
+          <div class="grain"></div>
+          <div class="content">
+            <p class="eyebrow">Menu gourmand</p>
+            <h2>Du <span class="gold">vrai</span><br>comfort food.</h2>
+            <p class="lead">Des recettes généreuses, des ingrédients frais et ce goût signature qu'on n'oublie pas.</p>
+            <div class="pills">
+              <span class="pill hot">Smash Burgers</span><span class="pill">Tacos</span><span class="pill">Pizza</span><span class="pill">Panini</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="scene">
+          <img class="bg" src="images/tacos-poulet.jpg" alt="Tacos poulet Oroujer">
+          <div class="grain"></div>
+          <div class="content">
+            <p class="eyebrow">7 catégories</p>
+            <h2>Tout ce que<br>tu <span class="gold">aimes.</span></h2>
+            <p class="lead">Un menu complet avec photos, descriptions et prix en MAD — facile à parcourir sur mobile.</p>
+            <div class="pills">
+              <span class="pill">Burgers</span><span class="pill">Tacos</span><span class="pill">Pizza</span>
+              <span class="pill">Sandwiches</span><span class="pill">Panini</span><span class="pill">Drinks</span><span class="pill gold">Desserts</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="scene">
+          <img class="bg" src="images/offer-combo.jpg" alt="Offre Royal Feast Box">
+          <div class="grain"></div>
+          <div class="content">
+            <p class="eyebrow">Offre spéciale</p>
+            <h2>The Royal<br><span class="gold">Feast Box.</span></h2>
+            <p class="lead">2 burgers + frites XL + onion rings + 2 boissons. Le combo parfait à partager.</p>
+            <div class="price-tag"><strong>139 MAD</strong><span>185 MAD</span></div>
+          </div>
+        </section>
+
+        <section class="scene">
+          <img class="bg" src="images/pizza-margherita.jpg" alt="Pizza artisanale Oroujer">
+          <div class="grain"></div>
+          <div class="content">
+            <p class="eyebrow">Commande facile</p>
+            <h2>Choisis.<br><span class="gold">Commande.</span><br>Déguste.</h2>
+            <p class="lead">Panier intelligent, codes promo, livraison ou pickup — puis commande directe sur WhatsApp en 1 clic.</p>
+            <div class="pills">
+              <span class="pill gold">Panier + Promo</span><span class="pill">Livraison / Pickup</span><span class="pill hot">WhatsApp 1 clic</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="scene">
+          <img class="bg" src="images/dessert-fondant.jpg" alt="Dessert fondant Oroujer">
+          <div class="grain"></div>
+          <div class="content">
+            <p class="eyebrow">OROUJER Snack House</p>
+            <h2>Ton prochain<br><span class="gold">craquage</span><br>commence ici.</h2>
+            <div class="cta-box">
+              <div class="cta-row">
+                <div class="cta-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.2a7 7 0 1 1 14 0c0 5-7 11.2-7 11.2Z"/><circle cx="12" cy="10" r="2.7"/></svg></div>
+                <div><span class="cta-main">Bd d'Anfa, Maârif</span><span class="cta-sub">Casablanca, Morocco</span></div>
+              </div>
+              <div class="cta-row">
+                <div class="cta-icon wa"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg></div>
+                <div><span class="cta-main">+212 6 61 23 45 67</span><span class="cta-sub">Commande directe sur WhatsApp</span></div>
+              </div>
+            </div>
+            <div class="order-pill"><span>Commander maintenant</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+          </div>
+        </section>
+
+        <div class="hint" id="hint">Clique pour pause / reprendre</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="ctrl" id="restartBtn" type="button">Rejouer</button>
+      <button class="ctrl" id="pauseBtn" type="button">Pause</button>
+    </div>
+    <p class="note"><strong>Astuce Instagram :</strong> ouvre cette page, mets en plein écran (F11), puis enregistre l'écran en format <strong>9:16</strong> (Reel/Story). Tu peux cliquer pour mettre en pause.</p>
+  </div>
+
+  <script>
+    (function () {
+      const scenes = Array.from(document.querySelectorAll('.scene'));
+      const bars = Array.from(document.querySelectorAll('.progress .bar'));
+      const fills = Array.from(document.querySelectorAll('.progress .bar i'));
+      const reel = document.getElementById('reel');
+      const restartBtn = document.getElementById('restartBtn');
+      const pauseBtn = document.getElementById('pauseBtn');
+      const hint = document.getElementById('hint');
+      const durations = [2600, 2600, 2600, 2800, 2800, 3400];
+      let index = 0;
+      let timer = null;
+      let paused = false;
+
+      function setScene(i) {
+        index = i;
+        scenes.forEach((s, idx) => s.classList.toggle('active', idx === i));
+        bars.forEach((b, idx) => {
+          b.classList.toggle('done', idx < i);
+          b.classList.toggle('active', idx === i);
+          fills[idx].style.animation = 'none';
+          fills[idx].style.width = idx < i ? '100%' : '0%';
+          void fills[idx].offsetWidth;
+          if (idx === i) {
+            fills[idx].style.animation = 'fill ' + durations[i] + 'ms linear forwards';
+            fills[idx].style.animationPlayState = paused ? 'paused' : 'running';
+          }
+        });
+      }
+      function clearTimer() { if (timer) { clearTimeout(timer); timer = null; } }
+      function scheduleNext() {
+        clearTimer();
+        if (paused) return;
+        timer = setTimeout(function () { var next = (index + 1) % scenes.length; setScene(next); scheduleNext(); }, durations[index]);
+      }
+      function play() { paused = false; pauseBtn.textContent = 'Pause'; hint.textContent = 'Clique pour pause / reprendre'; fills[index].style.animationPlayState = 'running'; scheduleNext(); }
+      function pause() { paused = true; pauseBtn.textContent = 'Reprendre'; hint.textContent = 'En pause — clique pour reprendre'; clearTimer(); fills[index].style.animationPlayState = 'paused'; }
+      function restart() { clearTimer(); paused = false; pauseBtn.textContent = 'Pause'; setScene(0); scheduleNext(); }
+      function toggle() { paused ? play() : pause(); }
+
+      reel.addEventListener('click', function (e) { if (e.target.closest('button')) return; toggle(); });
+      reel.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
+      restartBtn.addEventListener('click', restart);
+      pauseBtn.addEventListener('click', toggle);
+      setScene(0);
+      scheduleNext();
+    })();
+  </script>
+</body>
+</html>

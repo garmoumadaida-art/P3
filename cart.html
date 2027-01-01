@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart — Order Online | OROUJER Snack House</title>
+  <meta name="description" content="Review your OROUJER Snack House cart, adjust quantities, apply promo codes and checkout directly via WhatsApp with delivery or pickup in Casablanca.">
+  <meta name="theme-color" content="#241A17">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23641E16'/%3E%3Cpath d='M14 29h36a3 3 0 0 0 3-3 21 21 0 0 0-42 0 3 3 0 0 0 3 3z' fill='%23FFB52E'/%3E%3Crect x='12' y='32' width='40' height='5' rx='2.5' fill='%23E94B35'/%3E%3Cpath d='M14 40h36a3 3 0 0 1-3 6H17a3 3 0 0 1-3-6z' fill='%23FFB52E'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600;1,9..144,700;1,9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="OROUJER Snack House — Home">
+        <span class="brand-mark">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16a1 1 0 0 0 1-1 7 7 0 0 0-14 0 1 1 0 0 0 1 1z"/><path d="M3 14h18"/><path d="M4 17h16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">OROUJER</span>
+          <span class="brand-tagline">Snack House</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="cart.html" class="nav-link active">Cart</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="cart.html" class="nav-cart-link" aria-label="View shopping cart">
+          <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-count">0</span>
+        </a>
+        <button type="button" class="btn btn-primary btn-sm header-order-btn" data-order-now>
+          <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg>
+          Order Now
+        </button>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Drawer -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="index.html" class="mobile-nav-link">Home <span class="idx">01</span></a>
+      <a href="menu.html" class="mobile-nav-link">Menu <span class="idx">02</span></a>
+      <a href="about.html" class="mobile-nav-link">About Us <span class="idx">03</span></a>
+      <a href="contact.html" class="mobile-nav-link">Contact <span class="idx">04</span></a>
+      <a href="cart.html" class="mobile-nav-link active">Cart <span class="idx">05</span></a>
+    </nav>
+    <div class="mobile-menu-footer">
+      <button type="button" class="btn btn-whatsapp btn-block" data-order-now>
+        <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg>
+        Order on WhatsApp
+      </button>
+      <a href="tel:+212661234567" class="mobile-contact-line">
+        <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        +212 6 61 23 45 67
+      </a>
+      <span class="mobile-contact-line">
+        <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Bd d'Anfa, Maârif, Casablanca
+      </span>
+      <p class="mobile-hours">Daily 11:30 AM – Midnight &bull; Fri–Sun until 1:00 AM</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container page-hero-inner" data-reveal>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>Cart</span></nav>
+        <div><span class="eyebrow" style="justify-content:center">Almost at the Grill</span></div>
+        <h1>Your <em>Shopping Cart</em></h1>
+        <p class="page-hero-sub">Review your cravings, choose delivery or pickup, apply a promo code and send your order straight to our kitchen on WhatsApp.</p>
+        <div class="page-hero-pills">
+          <span class="hero-info-pill" id="cart-hero-count">0 items</span>
+          <span class="hero-info-pill">Free Delivery Over 150 MAD</span>
+          <span class="hero-info-pill">Cash on Delivery</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cart Content -->
+    <section class="section section-cream">
+      <div class="container">
+        <div id="cart-page-root">
+          <div class="cart-layout">
+            <!-- Left: items -->
+            <div>
+              <div class="order-type-bar" role="group" aria-label="Choose delivery or pickup">
+                <button type="button" class="order-type-btn active" data-order-type-btn="delivery" aria-pressed="true">
+                  <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="1"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                  <span>Delivery &bull; 30–40 min</span>
+                </button>
+                <button type="button" class="order-type-btn" data-order-type-btn="pickup" aria-pressed="false">
+                  <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                  <span>Pickup &bull; Free (15 min)</span>
+                </button>
+              </div>
+
+              <div class="cart-panel">
+                <div id="cart-toolbar" hidden>
+                  <a href="menu.html" class="text-link">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+                    Continue Shopping
+                  </a>
+                  <button type="button" id="clear-cart-btn">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+                    Clear Cart
+                  </button>
+                </div>
+                <div id="cart-items-list">
+                  <div class="empty-cart-state">
+                    <h3>Your cart is feeling light</h3>
+                    <p>Add your favorite burgers, tacos and pizzas from our menu to build your perfect meal.</p>
+                    <div class="empty-cart-actions"><a href="menu.html" class="btn btn-primary">Explore Menu</a></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: summary -->
+            <aside class="cart-summary-card" id="cart-summary-card" aria-label="Order summary">
+              <h2>Order Summary</h2>
+
+              <div class="free-delivery-track">
+                <div id="free-delivery-msg">Free delivery on orders over <strong>150 MAD</strong></div>
+                <div class="free-delivery-bar-bg" style="margin-bottom:0"><div id="free-delivery-bar"></div></div>
+              </div>
+
+              <div class="summary-rows">
+                <div class="sum-row"><span>Subtotal</span><strong id="sum-subtotal">0 MAD</strong></div>
+                <div class="sum-row" id="sum-discount-row" hidden><span>Promo Discount</span><strong id="sum-discount">0 MAD</strong></div>
+                <div class="sum-row"><span>Delivery Fee</span><strong id="sum-delivery">0 MAD</strong></div>
+                <div class="sum-row sum-total"><span>Total to Pay</span><strong id="sum-total">0 MAD</strong></div>
+              </div>
+
+              <p id="delivery-type-note">Delivery across Casablanca (30–40 min).</p>
+
+              <form id="promo-form" novalidate>
+                <div id="promo-input-row">
+                  <input type="text" id="promo-code-input" placeholder="Promo code" aria-label="Promo code" autocomplete="off" maxlength="20">
+                  <button type="submit" class="btn btn-outline-dark">Apply</button>
+                </div>
+                <div class="active-promo" id="active-promo" hidden>
+                  <span class="active-promo-left">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+                    <span class="active-promo-code">OROUJER10</span>
+                  </span>
+                  <button type="button" id="remove-promo-btn" aria-label="Remove promo code">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                  </button>
+                </div>
+                <p class="promo-feedback" id="promo-feedback" aria-live="polite"></p>
+              </form>
+
+              <div class="promo-suggest-row">
+                <span>Try a code:</span>
+                <button type="button" class="promo-chip" data-promo-suggest="OROUJER10">OROUJER10</button>
+                <button type="button" class="promo-chip" data-promo-suggest="WELCOME15">WELCOME15</button>
+              </div>
+
+              <button type="button" class="btn btn-whatsapp btn-block btn-lg" id="cart-whatsapp-btn" data-order-now>
+                <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.25 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.16 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+                Checkout on WhatsApp
+              </button>
+              <div class="summary-secure-note">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                Pay on delivery or pickup &bull; No prepayment required
+              </div>
+            </aside>
+          </div>
+
+          <!-- Suggestions -->
+          <section class="suggestions-section" aria-labelledby="suggestions-title">
+            <div class="section-head" data-reveal>
+              <span class="eyebrow eyebrow-dark">Complete Your Meal</span>
+              <h2 class="section-title" id="suggestions-title">You Might <em>Also Like</em></h2>
+              <p class="section-subtitle">Crowd-pleasing sides, sips and sweets that pair perfectly with your order.</p>
+            </div>
+            <div id="cart-suggestions-grid"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cart Promise Strip -->
+    <section class="section section-warm">
+      <div class="container">
+        <div class="grid-3">
+          <div class="feature-card" data-reveal>
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            </div>
+            <h3>Saved Automatically</h3>
+            <p>Your cart is saved right in your browser. Refresh the page or come back later — your food will be waiting for you.</p>
+          </div>
+          <div class="feature-card" data-reveal style="--reveal-delay:80ms">
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            </div>
+            <h3>Delivery or Pickup</h3>
+            <p>Switch between home delivery and free pickup at Bd d'Anfa, Maârif anytime. Pickup is ready in about 15 minutes.</p>
+          </div>
+          <div class="feature-card" data-reveal style="--reveal-delay:160ms">
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </div>
+            <h3>Instant WhatsApp Confirmation</h3>
+            <p>Your full itemized order is formatted automatically. Our team confirms your total and delivery time within minutes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-newsletter" data-reveal>
+        <div>
+          <h3>Join the Oroujer Club</h3>
+          <p>Get secret menu drops, weekend deals &amp; 15% off your first order straight to your inbox.</p>
+        </div>
+        <div>
+          <form class="newsletter-form js-newsletter-form" novalidate>
+            <input type="email" name="email" placeholder="Your email address" aria-label="Email address" required>
+            <button type="submit" class="btn btn-gold">
+              Subscribe
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </form>
+          <p class="newsletter-msg" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="brand" aria-label="OROUJER Snack House">
+            <span class="brand-mark">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16a1 1 0 0 0 1-1 7 7 0 0 0-14 0 1 1 0 0 0 1 1z"/><path d="M3 14h18"/><path d="M4 17h16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/></svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">OROUJER</span>
+              <span class="brand-tagline">Snack House</span>
+            </span>
+          </a>
+          <p>Casablanca's artisan snack house in Maârif. Smashed-to-order burgers, golden French tacos, wood-fired pizzas and homemade desserts — 100% halal, always fresh.</p>
+          <div class="social-links">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener" class="social-link" aria-label="TikTok">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4c.5 2.5 2.5 4.5 5 5"/></svg>
+            </a>
+            <a href="https://wa.me/212661234567" target="_blank" rel="noopener" class="social-link" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Explore</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Full Menu</a>
+            <a href="index.html#offers">Special Offers</a>
+            <a href="about.html">Our Story</a>
+            <a href="contact.html">Contact &amp; FAQ</a>
+            <a href="cart.html">Your Cart</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Our Menu</h4>
+          <div class="footer-links">
+            <a href="menu.html#burgers">Burgers</a>
+            <a href="menu.html#tacos">Tacos</a>
+            <a href="menu.html#pizza">Pizza</a>
+            <a href="menu.html#sandwiches">Sandwiches</a>
+            <a href="menu.html#panini">Panini</a>
+            <a href="menu.html#drinks">Drinks</a>
+            <a href="menu.html#desserts">Desserts</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Visit or Order</h4>
+          <div class="footer-contact-list">
+            <span class="footer-contact-item">
+              <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Bd d'Anfa, Maârif, Casablanca, Morocco
+            </span>
+            <a href="tel:+212661234567" class="footer-contact-item">
+              <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              +212 6 61 23 45 67
+            </a>
+            <a href="mailto:hello@oroujer.ma" class="footer-contact-item">
+              <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              hello@oroujer.ma
+            </a>
+            <div class="footer-contact-item">
+              <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <div>
+                <div>Daily 11:30 AM – Midnight</div>
+                <div>Fri – Sun until 1:00 AM</div>
+                <div class="open-status" data-open-status><span class="open-status-text">Open Now</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 OROUJER Snack House. Crafted with passion in Casablanca.</p>
+        <div class="footer-bottom-links">
+          <a href="menu.html">Order Online</a>
+          <a href="about.html">Halal Kitchen</a>
+          <a href="contact.html">FAQ</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/whatsapp.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

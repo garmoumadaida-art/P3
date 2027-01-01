@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OROUJER Snack House — Artisan Burgers, Tacos &amp; Pizza in Casablanca</title>
+  <meta name="description" content="OROUJER Snack House in Maârif, Casablanca. Smashed-to-order burgers, golden French tacos, wood-fired pizzas, fresh juices and homemade desserts. Order on WhatsApp.">
+  <meta name="theme-color" content="#241A17">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23641E16'/%3E%3Cpath d='M14 29h36a3 3 0 0 0 3-3 21 21 0 0 0-42 0 3 3 0 0 0 3 3z' fill='%23FFB52E'/%3E%3Crect x='12' y='32' width='40' height='5' rx='2.5' fill='%23E94B35'/%3E%3Cpath d='M14 40h36a3 3 0 0 1-3 6H17a3 3 0 0 1-3-6z' fill='%23FFB52E'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600;1,9..144,700;1,9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loader-screen" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-emblem">
+        <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 11h16a1 1 0 0 0 1-1 7 7 0 0 0-14 0 1 1 0 0 0 1 1z" fill="currentColor" fill-opacity="0.2"/>
+          <path d="M3 14h18"/>
+          <path d="M4 17h16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/>
+        </svg>
+      </div>
+      <div class="loader-brand">OROU<span>J</span>ER</div>
+      <div class="loader-tag">Snack House &bull; Casablanca</div>
+      <div class="loader-progress"><div id="loader-bar"></div></div>
+      <div class="loader-meta"><span>Heating the grill...</span><span id="loader-percent">0%</span></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="OROUJER Snack House — Home">
+        <span class="brand-mark">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16a1 1 0 0 0 1-1 7 7 0 0 0-14 0 1 1 0 0 0 1 1z"/><path d="M3 14h18"/><path d="M4 17h16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">OROUJER</span>
+          <span class="brand-tagline">Snack House</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="cart.html" class="nav-link">Cart</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="cart.html" class="nav-cart-link" aria-label="View shopping cart">
+          <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-count">0</span>
+        </a>
+        <button type="button" class="btn btn-primary btn-sm header-order-btn" data-order-now>
+          <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.25 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.16 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+          Order Now
+        </button>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Drawer -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="index.html" class="mobile-nav-link active">Home <span class="idx">01</span></a>
+      <a href="menu.html" class="mobile-nav-link">Menu <span class="idx">02</span></a>
+      <a href="about.html" class="mobile-nav-link">About Us <span class="idx">03</span></a>
+      <a href="contact.html" class="mobile-nav-link">Contact <span class="idx">04</span></a>
+      <a href="cart.html" class="mobile-nav-link">Cart <span class="idx">05</span></a>
+    </nav>
+    <div class="mobile-menu-footer">
+      <button type="button" class="btn btn-whatsapp btn-block" data-order-now>
+        <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg>
+        Order on WhatsApp
+      </button>
+      <a href="tel:+212661234567" class="mobile-contact-line">
+        <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        +212 6 61 23 45 67
+      </a>
+      <span class="mobile-contact-line">
+        <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Bd d'Anfa, Maârif, Casablanca
+      </span>
+      <p class="mobile-hours">Daily 11:30 AM – Midnight &bull; Fri–Sun until 1:00 AM</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" data-parallax-scope>
+      <div class="hero-glow-orb one"></div>
+      <div class="hero-glow-orb two"></div>
+
+      <!-- Floating decorative food art -->
+      <div class="hero-deco d1" data-parallax="42" aria-hidden="true">
+        <svg width="64" height="64" viewBox="0 0 64 64">
+          <circle cx="32" cy="35" r="23" fill="#E94B35"/>
+          <circle cx="32" cy="35" r="17" fill="#F28C38" opacity="0.45"/>
+          <path d="M32 15c-5-6-12-4-13 1 4 1 8 2 13-1zm0 0c5-6 12-4 13 1-4 1-8 2-13-1zm0 0c0-6 2-9 5-11" stroke="#641E16" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="hero-deco d2" data-parallax="30" aria-hidden="true">
+        <svg width="74" height="56" viewBox="0 0 74 56">
+          <path d="M8 30C22 12 44 10 62 20c-8 18-30 26-52 16z" fill="#FFB52E" transform="rotate(-18 37 28)"/>
+          <path d="M11 36c-6 2-8-3-5-7 3-3 7-2 9 1" stroke="#641E16" stroke-width="4" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="hero-deco d3" data-parallax="48" aria-hidden="true">
+        <svg width="56" height="70" viewBox="0 0 56 70">
+          <path d="M28 6C44 18 50 40 28 64 6 40 12 18 28 6z" fill="#FFB52E"/>
+          <path d="M28 18v36M28 32l-9-7M28 40l9-8" stroke="#641E16" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>
+        </svg>
+      </div>
+      <div class="hero-deco d4" data-parallax="24" aria-hidden="true">
+        <svg width="58" height="58" viewBox="0 0 58 58">
+          <path d="M29 4l6.5 17.5L53 29l-17.5 7.5L29 54l-6.5-17.5L5 29l17.5-7.5z" fill="#E94B35"/>
+          <circle cx="29" cy="29" r="5" fill="#FFB52E"/>
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-badge hero-anim" style="--d:.1s">
+              <span class="pulse-dot"></span>
+              <span>Maârif, Casablanca &bull; Fresh on the grill now</span>
+            </div>
+
+            <h1 class="hero-title">
+              <span class="reveal-mask"><span style="--d:.18s">Crafted to</span></span>
+              <span class="reveal-mask"><span style="--d:.28s"><em>Crave</em>, Smashed</span></span>
+              <span class="reveal-mask"><span style="--d:.38s">to Perfection.</span></span>
+            </h1>
+
+            <p class="hero-subtitle hero-anim" style="--d:.5s">
+              Artisan smash burgers, golden French tacos, wood-fired pizzas and decadent homemade desserts. Made fresh to order in the heart of Maârif with 100% halal ingredients.
+            </p>
+
+            <div class="hero-cta-group hero-anim" style="--d:.62s">
+              <button type="button" class="btn btn-primary btn-lg" data-order-now data-magnetic>
+                <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                Order Now
+              </button>
+              <a href="menu.html" class="btn btn-outline-light btn-lg" data-magnetic>
+                Explore Menu
+                <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+
+            <div class="hero-stats hero-anim" style="--d:.74s">
+              <div class="hero-stat"><strong>28+</strong><span>Signature Recipes</span></div>
+              <div class="hero-stat"><strong>4.9 / 5</strong><span>2,400+ Happy Reviews</span></div>
+              <div class="hero-stat"><strong>30 min</strong><span>Avg. Fast Delivery</span></div>
+            </div>
+          </div>
+
+          <!-- Hero Visual Stage -->
+          <div class="hero-stage">
+            <div class="hero-ring-wrap" data-parallax="10" aria-hidden="true">
+              <div class="hero-ring-bg"></div>
+              <svg class="rotating-ring" viewBox="0 0 560 560">
+                <defs>
+                  <path id="heroCirclePath" d="M 280,280 m -236,0 a 236,236 0 1,1 472,0 a 236,236 0 1,1 -472,0"/>
+                </defs>
+                <text textLength="1480" lengthAdjust="spacing">
+                  <textPath href="#heroCirclePath">OROUJER SNACK HOUSE &#9679; FRESH NEVER FROZEN &#9679; SINCE 2018 &#9679; </textPath>
+                </text>
+              </svg>
+            </div>
+
+            <div class="hero-photo-frame" data-parallax="18">
+              <img src="images/hero-burger.jpg" alt="Signature Oroujer double smash burger with melted cheddar, crisp lettuce and toasted brioche" fetchpriority="high">
+            </div>
+
+            <div class="hero-fresh-card" data-parallax="36">
+              <div class="float-wrap" style="display:flex;align-items:center;gap:12px;">
+                <div class="fresh-card-icon">
+                  <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+                </div>
+                <div>
+                  <strong>100% Fresh Halal</strong>
+                  <span>Smashed to order, never frozen</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-price-card" data-parallax="28">
+              <div class="hero-price-top">
+                <img src="images/burger-classic.jpg" alt="Oroujer Classic Smash burger">
+                <div>
+                  <h3>Oroujer Classic</h3>
+                  <div class="hero-price-meta"><strong>49 MAD</strong><span>&#9733; 4.9</span></div>
+                </div>
+              </div>
+              <button type="button" class="btn btn-gold btn-sm" data-add-to-cart="b1">
+                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#featured" class="hero-scroll-cue" aria-label="Scroll down to featured dishes">
+        <span class="scroll-mouse"></span>
+        <span>Scroll to feast</span>
+      </a>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <div class="marquee-band" aria-label="Restaurant highlights">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-item">Smashed to Order <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg></span>
+          <span class="marquee-item">100% Halal Beef <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg></span>
+          <span class="marquee-item">Golden French Tacos <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg></span>
+          <span class="marquee-item">Wood-Fired Pizza <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg></span>
+          <span class="marquee-item">Homemade Sauces <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg></span>
+          <span class="marquee-item">Free Delivery Over 150 MAD <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg></span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span class="marquee-item">Smashed to Order <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg></span>
+          <span class="marquee-item">100% Halal Beef <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg></span>
+          <span class="marquee-item">Golden French Tacos <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg></span>
+          <span class="marquee-item">Wood-Fired Pizza <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg></span>
+          <span class="marquee-item">Homemade Sauces <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg></span>
+          <span class="marquee-item">Free Delivery Over 150 MAD <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= FEATURED PRODUCTS ================= -->
+    <section class="section section-cream" id="featured">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="eyebrow eyebrow-dark">Customer Favorites</span>
+          <h2 class="section-title">Our Most <em>Craved</em> Creations</h2>
+          <p class="section-subtitle">Handpicked stars of our kitchen — from juicy double-smash burgers and cheesy French tacos to wood-fired pizzas and sweet endings.</p>
+        </div>
+
+        <div class="filter-tabs" data-reveal role="group" aria-label="Filter featured products">
+          <button type="button" class="filter-tab active" data-featured-filter="all" aria-pressed="true">All Favorites</button>
+          <button type="button" class="filter-tab" data-featured-filter="Burgers" aria-pressed="false">Burgers</button>
+          <button type="button" class="filter-tab" data-featured-filter="Tacos" aria-pressed="false">Tacos</button>
+          <button type="button" class="filter-tab" data-featured-filter="Pizza" aria-pressed="false">Pizza</button>
+          <button type="button" class="filter-tab" data-featured-filter="Desserts" aria-pressed="false">Desserts</button>
+        </div>
+
+        <div class="products-grid" id="featured-grid">
+          <!-- Populated by main.js from products.js -->
+          <article class="product-card">
+            <div class="product-media"><img src="images/burger-classic.jpg" alt="Oroujer Classic Smash"></div>
+            <div class="product-body">
+              <div class="product-meta"><span class="product-category">Burgers</span></div>
+              <h3 class="product-title">Oroujer Classic Smash</h3>
+              <p class="product-desc">Double smashed halal beef, aged cheddar and signature Oroujer sauce on brioche.</p>
+              <div class="product-footer"><span class="product-price">49 MAD</span><a href="menu.html" class="btn btn-burgundy btn-sm">Order</a></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-bottom-cta" data-reveal>
+          <a href="menu.html" class="btn btn-burgundy btn-lg">
+            Explore All 28 Dishes
+            <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SPECIAL OFFERS ================= -->
+    <section class="section section-dark" id="offers">
+      <div class="container">
+        <div class="offers-topbar" data-reveal>
+          <div class="section-head">
+            <span class="eyebrow">Limited-Time Deals</span>
+            <h2 class="section-title">Special Offers, <em>Serious</em> Savings</h2>
+            <p class="section-subtitle">Generous bundles crafted for sharing — stacked with your favorites at prices that make every meal a celebration.</p>
+          </div>
+          <div class="offer-countdown-wrap">
+            <span class="cd-label">Today's deals refresh in</span>
+            <div id="offer-countdown" aria-label="Offer countdown timer">
+              <div class="cd-box"><strong id="cd-hours">00</strong><span>Hours</span></div>
+              <span class="cd-sep">:</span>
+              <div class="cd-box"><strong id="cd-mins">00</strong><span>Mins</span></div>
+              <span class="cd-sep">:</span>
+              <div class="cd-box"><strong id="cd-secs">00</strong><span>Secs</span></div>
+            </div>
+          </div>
+        </div>
+
+        <article class="offer-feature" data-reveal>
+          <div class="offer-feature-media">
+            <img src="images/offer-combo.jpg" alt="The Royal Feast Box — burgers, loaded fries, onion rings and soft drinks" loading="lazy">
+          </div>
+          <div class="offer-feature-body">
+            <span class="offer-save-badge">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+              Most Popular Bundle &bull; Save 25%
+            </span>
+            <h3 class="offer-feature-title">The Royal Feast Box</h3>
+            <p class="offer-desc">2 Oroujer Classic Smash Burgers + XL Loaded Cheese Fries + 6 Crispy Onion Rings + 2 Ice-Cold Soft Drinks. Everything you love, stacked in one royal box.</p>
+            <div class="offer-price-row">
+              <span class="offer-price">139 MAD</span>
+              <span class="offer-old-price">185 MAD</span>
+              <span class="offer-price-note">Feeds 2–3 hungry foodies</span>
+            </div>
+            <div class="offer-actions">
+              <button type="button" class="btn btn-gold" data-add-to-cart="offer-1">
+                <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="20.5" r="1.4"/><circle cx="18" cy="20.5" r="1.4"/><path d="M2 3h2.5l2.3 11.5a2 2 0 0 0 2 1.5h8.4a2 2 0 0 0 2-1.5L20.5 7H5.5"/><path d="M16 3v6M13 6h6"/></svg>
+                Add to Cart
+              </button>
+              <button type="button" class="btn btn-outline-light" data-order-now data-order-item="offer-1">
+                <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg>
+                Order on WhatsApp
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <div class="offers-grid">
+          <article class="offer-card" data-reveal style="--reveal-delay:80ms">
+            <div class="offer-card-media">
+              <img src="images/offer-duo.jpg" alt="Duo Tacos Lovers bundle" loading="lazy">
+              <span class="product-badge badge-gold">Save 26%</span>
+            </div>
+            <div class="offer-card-body">
+              <h3 class="offer-card-title">Duo Tacos Lovers</h3>
+              <p class="offer-card-desc">2 Tacos Mixte Deluxe + Golden Fries to share + 2 Fresh Mint Mojitos. Made for two hungry foodies.</p>
+              <div class="offer-price-row">
+                <span class="offer-price">95 MAD</span>
+                <span class="offer-old-price">128 MAD</span>
+              </div>
+              <div class="offer-card-actions">
+                <button type="button" class="btn btn-gold" data-add-to-cart="offer-2">Add to Cart</button>
+                <button type="button" class="btn btn-outline-light" data-order-now data-order-item="offer-2">WhatsApp</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="offer-card" data-reveal style="--reveal-delay:160ms">
+            <div class="offer-card-media">
+              <img src="images/offer-family.jpg" alt="La Famiglia Grande family pizza and burger feast" loading="lazy">
+              <span class="product-badge badge-gold">Save 24%</span>
+            </div>
+            <div class="offer-card-body">
+              <h3 class="offer-card-title">La Famiglia Grande</h3>
+              <p class="offer-card-desc">2 Wood-Fired Pizzas + 2 Smash Burgers + Family Loaded Fries + 1L Freshly Squeezed Orange Juice.</p>
+              <div class="offer-price-row">
+                <span class="offer-price">219 MAD</span>
+                <span class="offer-old-price">289 MAD</span>
+              </div>
+              <div class="offer-card-actions">
+                <button type="button" class="btn btn-gold" data-add-to-cart="offer-3">Add to Cart</button>
+                <button type="button" class="btn btn-outline-light" data-order-now data-order-item="offer-3">WhatsApp</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="offers-footnote" data-reveal>
+          Free delivery across Casablanca on orders over <strong>150 MAD</strong> &nbsp;&bull;&nbsp; Use code <strong>OROUJER10</strong> for 10% off or <strong>WELCOME15</strong> for 15% off first orders (60+ MAD).
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= WHY US ================= -->
+    <section class="section section-warm" id="why-us">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="eyebrow eyebrow-dark">The Oroujer Standard</span>
+          <h2 class="section-title">Why Foodies <em>Choose</em> Us</h2>
+          <p class="section-subtitle">We sweat the small details so every bite hits differently — real ingredients, honest craft and service with heart.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card" data-reveal style="--reveal-delay:0ms">
+            <div class="feature-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+            </div>
+            <h3>Smashed Fresh to Order</h3>
+            <p>Never frozen, never pre-cooked. Every patty is smashed on a 260°C flat-top grill the second you order for caramelized edges and a juicy center.</p>
+          </article>
+
+          <article class="feature-card" data-reveal style="--reveal-delay:80ms">
+            <div class="feature-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </div>
+            <h3>100% Halal &amp; Local</h3>
+            <p>Certified halal beef and chicken from trusted Moroccan butchers, paired with farm-fresh produce delivered to our Maârif kitchen every morning.</p>
+          </article>
+
+          <article class="feature-card" data-reveal style="--reveal-delay:160ms">
+            <div class="feature-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V7"/><path d="M12 9c-2.5 0-4-1.5-4-4 2.5 0 4 1.5 4 4z"/><path d="M12 9c2.5 0 4-1.5 4-4-2.5 0-4 1.5-4 4z"/><path d="M12 14c-2.5 0-4-1.5-4-4 2.5 0 4 1.5 4 4z"/><path d="M12 14c2.5 0 4-1.5 4-4-2.5 0-4 1.5-4 4z"/></svg>
+            </div>
+            <h3>House-Made Everything</h3>
+            <p>From pillowy brioche buns and 48-hour pizza dough to our secret Oroujer sauce and spiced harissa mayo — crafted in-house daily.</p>
+          </article>
+
+          <article class="feature-card" data-reveal style="--reveal-delay:240ms">
+            <div class="feature-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="1"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            <h3>Hot &amp; Fast Delivery</h3>
+            <p>Insulated thermal packaging and dedicated riders keep your fries crispy, cheese gooey and shakes frosty from our kitchen to your door.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT TEASER ================= -->
+    <section class="section section-cream">
+      <div class="container">
+        <div class="about-teaser-grid">
+          <div class="collage" data-reveal="left">
+            <div class="collage-main">
+              <img src="images/about-chef.jpg" alt="Oroujer chef crafting fresh burgers on the grill" loading="lazy">
+            </div>
+            <div class="collage-sub">
+              <img src="images/about-interior.jpg" alt="Warm and cozy dining room at Oroujer Snack House" loading="lazy">
+            </div>
+            <div class="collage-badge">
+              <strong>2018</strong>
+              <span>Maârif Since</span>
+            </div>
+          </div>
+
+          <div data-reveal="right">
+            <span class="eyebrow eyebrow-dark">Our Story</span>
+            <h2 class="section-title">More Than a Snack. <em>A Casablanca Ritual.</em></h2>
+            <p class="section-subtitle" style="margin-bottom:14px">It started with one small grill on Bd d'Anfa, a family spice blend and an obsession with doing simple food extraordinarily well.</p>
+            <p style="color:var(--muted);line-height:1.8;margin-bottom:6px">Today, Oroujer is where late-night cravings meet chef-level craft. Friends gather over bubbling cheese tacos, families share wood-fired pies, and regulars know our team by name.</p>
+
+            <ul class="check-list">
+              <li>
+                <span class="check-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <div>Secret house sauces simmered fresh every morning</div>
+              </li>
+              <li>
+                <span class="check-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <div>Artisan brioche &amp; pizza dough made in-house daily</div>
+              </li>
+              <li>
+                <span class="check-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <div>Generous portions, honest prices in Moroccan Dirhams</div>
+              </li>
+            </ul>
+
+            <a href="about.html" class="btn btn-burgundy btn-lg">
+              Discover Our Story
+              <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= REVIEWS ================= -->
+    <section class="section section-warm" id="reviews">
+      <div class="container">
+        <div class="reviews-header-row" data-reveal>
+          <div class="section-head">
+            <span class="eyebrow eyebrow-dark">Word on the Street</span>
+            <h2 class="section-title">Loved by <em>Casablanca</em> Foodies</h2>
+            <p class="section-subtitle">Real reviews from real regulars — rated 4.9 out of 5 across 2,400+ orders.</p>
+          </div>
+          <div class="carousel-controls">
+            <button type="button" class="carousel-arrow" id="reviews-prev" aria-label="Previous reviews">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            </button>
+            <button type="button" class="carousel-arrow" id="reviews-next" aria-label="Next reviews">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div id="reviews-viewport" data-reveal>
+          <div id="reviews-track">
+            <article class="review-card">
+              <div class="review-top">
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <svg class="review-quote" width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M9.5 5C6.5 6.8 4.5 9.5 4.5 13.2c0 3.1 1.8 5.3 4.2 5.3 2 0 3.5-1.5 3.5-3.5s-1.4-3.3-3.2-3.3c-.4 0-.7.1-.9.1.3-1.9 1.7-3.6 3.4-4.7L9.5 5zm9.3 0c-3 1.8-5 4.5-5 8.2 0 3.1 1.8 5.3 4.2 5.3 2 0 3.5-1.5 3.5-3.5s-1.4-3.3-3.2-3.3c-.4 0-.7.1-.9.1.3-1.9 1.7-3.6 3.4-4.7L18.8 5z"/></svg>
+              </div>
+              <p class="review-text">"The Oroujer Classic Smash is hands down the best burger in Maârif. Crispy caramelized edges, soft brioche and that sauce — unreal. Delivery arrived hot in 25 minutes!"</p>
+              <div class="review-author">
+                <div class="review-avatar">YB</div>
+                <div><span class="review-name">Yasmine Benali</span><span class="review-role">Orders the Classic Smash weekly</span></div>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-top">
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <svg class="review-quote" width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M9.5 5C6.5 6.8 4.5 9.5 4.5 13.2c0 3.1 1.8 5.3 4.2 5.3 2 0 3.5-1.5 3.5-3.5s-1.4-3.3-3.2-3.3c-.4 0-.7.1-.9.1.3-1.9 1.7-3.6 3.4-4.7L9.5 5zm9.3 0c-3 1.8-5 4.5-5 8.2 0 3.1 1.8 5.3 4.2 5.3 2 0 3.5-1.5 3.5-3.5s-1.4-3.3-3.2-3.3c-.4 0-.7.1-.9.1.3-1.9 1.7-3.6 3.4-4.7L18.8 5z"/></svg>
+              </div>
+              <p class="review-text">"Finally a French tacos done properly! The Tacos Mixte Deluxe is generous, cheesy and perfectly grilled. WhatsApp ordering takes literally one minute."</p>
+              <div class="review-author">
+                <div class="review-avatar alt">MK</div>
+                <div><span class="review-name">Mehdi Kabbaj</span><span class="review-role">Tacos Mixte Deluxe fan</span></div>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-top">
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <svg class="review-quote" width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M9.5 5C6.5 6.8 4.5 9.5 4.5 13.2c0 3.1 1.8 5.3 4.2 5.3 2 0 3.5-1.5 3.5-3.5s-1.4-3.3-3.2-3.3c-.4 0-.7.1-.9.1.3-1.9 1.7-3.6 3.4-4.7L9.5 5zm9.3 0c-3 1.8-5 4.5-5 8.2 0 3.1 1.8 5.3 4.2 5.3 2 0 3.5-1.5 3.5-3.5s-1.4-3.3-3.2-3.3c-.4 0-.7.1-.9.1.3-1.9 1.7-3.6 3.4-4.7L18.8 5z"/></svg>
+              </div>
+              <p class="review-text">"We come with the kids every Friday for the La Famiglia Grande offer. Wood-fired crust, fresh juice, warm lighting and the friendliest staff in Casablanca."</p>
+              <div class="review-author">
+                <div class="review-avatar">SR</div>
+                <div><span class="review-name">Salma El Rami</span><span class="review-role">Friday family regular</span></div>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-top">
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <svg class="review-quote" width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M9.5 5C6.5 6.8 4.5 9.5 4.5 13.2c0 3.1 1.8 5.3 4.2 5.3 2 0 3.5-1.5 3.5-3.5s-1.4-3.3-3.2-3.3c-.4 0-.7.1-.9.1.3-1.9 1.7-3.6 3.4-4.7L9.5 5zm9.3 0c-3 1.8-5 4.5-5 8.2 0 3.1 1.8 5.3 4.2 5.3 2 0 3.5-1.5 3.5-3.5s-1.4-3.3-3.2-3.3c-.4 0-.7.1-.9.1.3-1.9 1.7-3.6 3.4-4.7L18.8 5z"/></svg>
+              </div>
+              <p class="review-text">"Pepperoni Inferno with chili honey is a game changer. You can taste real wood-fire char and quality cheese in every slice. Best pizza crust in town."</p>
+              <div class="review-author">
+                <div class="review-avatar alt">AE</div>
+                <div><span class="review-name">Amine El Fassi</span><span class="review-role">Pizza lover, Gauthier</span></div>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-top">
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <svg class="review-quote" width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M9.5 5C6.5 6.8 4.5 9.5 4.5 13.2c0 3.1 1.8 5.3 4.2 5.3 2 0 3.5-1.5 3.5-3.5s-1.4-3.3-3.2-3.3c-.4 0-.7.1-.9.1.3-1.9 1.7-3.6 3.4-4.7L9.5 5zm9.3 0c-3 1.8-5 4.5-5 8.2 0 3.1 1.8 5.3 4.2 5.3 2 0 3.5-1.5 3.5-3.5s-1.4-3.3-3.2-3.3c-.4 0-.7.1-.9.1.3-1.9 1.7-3.6 3.4-4.7L18.8 5z"/></svg>
+              </div>
+              <p class="review-text">"Don't skip the desserts! The Fondant Chocolat Coulant is warm and molten inside, and the Oreo milkshake is dangerously thick and creamy."</p>
+              <div class="review-author">
+                <div class="review-avatar">KM</div>
+                <div><span class="review-name">Khadija Mansouri</span><span class="review-role">Sweet tooth, Racine</span></div>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-top">
+                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <svg class="review-quote" width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M9.5 5C6.5 6.8 4.5 9.5 4.5 13.2c0 3.1 1.8 5.3 4.2 5.3 2 0 3.5-1.5 3.5-3.5s-1.4-3.3-3.2-3.3c-.4 0-.7.1-.9.1.3-1.9 1.7-3.6 3.4-4.7L9.5 5zm9.3 0c-3 1.8-5 4.5-5 8.2 0 3.1 1.8 5.3 4.2 5.3 2 0 3.5-1.5 3.5-3.5s-1.4-3.3-3.2-3.3c-.4 0-.7.1-.9.1.3-1.9 1.7-3.6 3.4-4.7L18.8 5z"/></svg>
+              </div>
+              <p class="review-text">"Late-night savior! Open till midnight (1 AM on weekends), super clean kitchen and consistent quality every single time. Harissa Fire Burger is my go-to."</p>
+              <div class="review-author">
+                <div class="review-avatar alt">OT</div>
+                <div><span class="review-name">Oussama Tazi</span><span class="review-role">Night owl from Bourgogne</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="carousel-dots" id="reviews-dots"></div>
+      </div>
+    </section>
+
+    <!-- ================= CTA BANNER ================= -->
+    <section class="section section-cream pt-0">
+      <div class="container">
+        <div class="cta-banner" data-reveal>
+          <div class="cta-banner-inner">
+            <div>
+              <h2>Hungry Right Now? <em>Let's Fix That.</em></h2>
+              <p>Order online in seconds or message us directly on WhatsApp. Hot, fresh food delivered to your door anywhere in Casablanca.</p>
+            </div>
+            <div class="cta-actions">
+              <button type="button" class="btn btn-gold btn-lg" data-order-now>Order Now</button>
+              <a href="menu.html" class="btn btn-outline-light btn-lg">Browse Menu</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-newsletter" data-reveal>
+        <div>
+          <h3>Join the Oroujer Club</h3>
+          <p>Get secret menu drops, weekend deals &amp; 15% off your first order straight to your inbox.</p>
+        </div>
+        <div>
+          <form class="newsletter-form js-newsletter-form" novalidate>
+            <input type="email" name="email" placeholder="Your email address" aria-label="Email address" required>
+            <button type="submit" class="btn btn-gold">
+              Subscribe
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </form>
+          <p class="newsletter-msg" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="brand" aria-label="OROUJER Snack House">
+            <span class="brand-mark">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16a1 1 0 0 0 1-1 7 7 0 0 0-14 0 1 1 0 0 0 1 1z"/><path d="M3 14h18"/><path d="M4 17h16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/></svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">OROUJER</span>
+              <span class="brand-tagline">Snack House</span>
+            </span>
+          </a>
+          <p>Casablanca's artisan snack house in Maârif. Smashed-to-order burgers, golden French tacos, wood-fired pizzas and homemade desserts — 100% halal, always fresh.</p>
+          <div class="social-links">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener" class="social-link" aria-label="TikTok">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4c.5 2.5 2.5 4.5 5 5"/></svg>
+            </a>
+            <a href="https://wa.me/212661234567" target="_blank" rel="noopener" class="social-link" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.25 8.24z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Explore</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Full Menu</a>
+            <a href="index.html#offers">Special Offers</a>
+            <a href="about.html">Our Story</a>
+            <a href="contact.html">Contact &amp; FAQ</a>
+            <a href="cart.html">Your Cart</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Our Menu</h4>
+          <div class="footer-links">
+            <a href="menu.html#burgers">Burgers</a>
+            <a href="menu.html#tacos">Tacos</a>
+            <a href="menu.html#pizza">Pizza</a>
+            <a href="menu.html#sandwiches">Sandwiches</a>
+            <a href="menu.html#panini">Panini</a>
+            <a href="menu.html#drinks">Drinks</a>
+            <a href="menu.html#desserts">Desserts</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Visit or Order</h4>
+          <div class="footer-contact-list">
+            <span class="footer-contact-item">
+              <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Bd d'Anfa, Maârif, Casablanca, Morocco
+            </span>
+            <a href="tel:+212661234567" class="footer-contact-item">
+              <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              +212 6 61 23 45 67
+            </a>
+            <a href="mailto:hello@oroujer.ma" class="footer-contact-item">
+              <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              hello@oroujer.ma
+            </a>
+            <div class="footer-contact-item">
+              <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <div>
+                <div>Daily 11:30 AM – Midnight</div>
+                <div>Fri – Sun until 1:00 AM</div>
+                <div class="open-status" data-open-status><span class="open-status-text">Open Now</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 OROUJER Snack House. Crafted with passion in Casablanca.</p>
+        <div class="footer-bottom-links">
+          <a href="menu.html">Order Online</a>
+          <a href="about.html">Halal Kitchen</a>
+          <a href="contact.html">FAQ</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/whatsapp.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

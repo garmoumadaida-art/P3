@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — Our Story, Craft &amp; Team | OROUJER Snack House</title>
+  <meta name="description" content="Discover the story of OROUJER Snack House in Maârif, Casablanca. 100% halal ingredients, house-made sauces, passionate chefs and a decade of delicious craft.">
+  <meta name="theme-color" content="#241A17">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23641E16'/%3E%3Cpath d='M14 29h36a3 3 0 0 0 3-3 21 21 0 0 0-42 0 3 3 0 0 0 3 3z' fill='%23FFB52E'/%3E%3Crect x='12' y='32' width='40' height='5' rx='2.5' fill='%23E94B35'/%3E%3Cpath d='M14 40h36a3 3 0 0 1-3 6H17a3 3 0 0 1-3-6z' fill='%23FFB52E'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600;1,9..144,700;1,9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="OROUJER Snack House — Home">
+        <span class="brand-mark">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16a1 1 0 0 0 1-1 7 7 0 0 0-14 0 1 1 0 0 0 1 1z"/><path d="M3 14h18"/><path d="M4 17h16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">OROUJER</span>
+          <span class="brand-tagline">Snack House</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="about.html" class="nav-link active">About Us</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="cart.html" class="nav-link">Cart</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="cart.html" class="nav-cart-link" aria-label="View shopping cart">
+          <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-count">0</span>
+        </a>
+        <button type="button" class="btn btn-primary btn-sm header-order-btn" data-order-now>
+          <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg>
+          Order Now
+        </button>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Drawer -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="index.html" class="mobile-nav-link">Home <span class="idx">01</span></a>
+      <a href="menu.html" class="mobile-nav-link">Menu <span class="idx">02</span></a>
+      <a href="about.html" class="mobile-nav-link active">About Us <span class="idx">03</span></a>
+      <a href="contact.html" class="mobile-nav-link">Contact <span class="idx">04</span></a>
+      <a href="cart.html" class="mobile-nav-link">Cart <span class="idx">05</span></a>
+    </nav>
+    <div class="mobile-menu-footer">
+      <button type="button" class="btn btn-whatsapp btn-block" data-order-now>
+        <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg>
+        Order on WhatsApp
+      </button>
+      <a href="tel:+212661234567" class="mobile-contact-line">
+        <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        +212 6 61 23 45 67
+      </a>
+      <span class="mobile-contact-line">
+        <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Bd d'Anfa, Maârif, Casablanca
+      </span>
+      <p class="mobile-hours">Daily 11:30 AM – Midnight &bull; Fri–Sun until 1:00 AM</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container page-hero-inner" data-reveal>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>About Us</span></nav>
+        <div><span class="eyebrow" style="justify-content:center">Est. 2018 &bull; Maârif, Casablanca</span></div>
+        <h1>More Than a Meal. <em>A Story.</em></h1>
+        <p class="page-hero-sub">Born from a family recipe notebook and a single flat-top grill, Oroujer has grown into one of Casablanca's most loved neighborhood snack houses — without ever losing its soul.</p>
+        <div class="page-hero-pills">
+          <span class="hero-info-pill">100% Halal Kitchen</span>
+          <span class="hero-info-pill">Fresh, Never Frozen</span>
+          <span class="hero-info-pill">4.9 &#9733; Average Rating</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="section section-cream">
+      <div class="container">
+        <div class="story-grid">
+          <div class="collage" data-reveal="left">
+            <div class="collage-main">
+              <img src="images/about-interior.jpg" alt="Warmly lit interior of Oroujer Snack House in Maârif" loading="lazy">
+            </div>
+            <div class="collage-sub">
+              <img src="images/about-chef.jpg" alt="Our chef at work in the Oroujer kitchen" loading="lazy">
+            </div>
+            <div class="collage-badge">
+              <strong>2018</strong>
+              <span>Where It Began</span>
+            </div>
+          </div>
+
+          <div data-reveal="right">
+            <span class="eyebrow eyebrow-dark">How It All Started</span>
+            <h2 class="section-title">One Small Grill, <em>One Big</em> Obsession</h2>
+            <div class="prose-block" style="margin-top:20px">
+              <p>In 2018, founder <strong>Karim Benali</strong> opened a tiny 12-seat snack counter on Bd d'Anfa with a simple conviction: <em>"Casablanca deserves street food made with restaurant-level care."</em></p>
+              <p>Instead of cutting corners, we baked our own brioche, simmered our sauces from scratch and sourced beef directly from certified halal local butchers. Word traveled fast. What began as a lunchtime secret became the late-night meeting point for students, families and food lovers across the city.</p>
+              <p>Today our kitchen serves thousands of meals every month — but every burger is still smashed by hand, every taco folded fresh and every guest greeted like family.</p>
+            </div>
+
+            <ul class="check-list">
+              <li>
+                <span class="check-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <div>Certified 100% Halal Meat <span>Sourced from trusted local Moroccan butchers</span></div>
+              </li>
+              <li>
+                <span class="check-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <div>House-Made Brioche &amp; Sauces <span>Baked and simmered fresh in our Maârif kitchen daily</span></div>
+              </li>
+              <li>
+                <span class="check-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <div>Zero Shortcuts on Flavor <span>48-hour dough fermentation and daily farmers' market produce</span></div>
+              </li>
+            </ul>
+
+            <a href="menu.html" class="btn btn-burgundy btn-lg">
+              Taste the Story
+              <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Stats Band -->
+        <div class="stats-band" style="margin-top:84px" data-reveal>
+          <div class="stat-item">
+            <span class="stat-value" data-counter data-target="8" data-suffix="+">8+</span>
+            <span class="stat-label">Years in Maârif</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" data-counter data-target="250" data-suffix="K+">250K+</span>
+            <span class="stat-label">Meals Served</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" data-counter data-target="4.9" data-decimals="1">4.9</span>
+            <span class="stat-label">Average Guest Rating</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" data-counter data-target="32">32</span>
+            <span class="stat-label">Passionate Team Members</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Process -->
+    <section class="section section-warm">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="eyebrow eyebrow-dark">From Kitchen to Craving</span>
+          <h2 class="section-title">The Craft Behind <em>Every Bite</em></h2>
+          <p class="section-subtitle">Four simple steps we refuse to compromise on — from sunrise deliveries to the moment your order leaves our kitchen.</p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card" data-reveal style="--reveal-delay:0ms">
+            <div class="process-media">
+              <img src="images/about-ingredients.jpg" alt="Fresh vegetables and quality raw ingredients" loading="lazy">
+              <span class="process-step">01</span>
+            </div>
+            <div class="process-body">
+              <h3>Sourced Every Morning</h3>
+              <p>Crisp lettuce, ripe tomatoes, artisan cheeses and certified halal cuts arrive fresh each morning — never from the freezer.</p>
+            </div>
+          </article>
+
+          <article class="process-card" data-reveal style="--reveal-delay:80ms">
+            <div class="process-media">
+              <img src="images/about-chef.jpg" alt="Chef working on a flaming grill" loading="lazy">
+              <span class="process-step">02</span>
+            </div>
+            <div class="process-body">
+              <h3>Fire, Steam &amp; Skill</h3>
+              <p>Our chefs press patties on a searing 260°C flat-top, fold French tacos golden-crisp and bake pizza in a blazing stone oven.</p>
+            </div>
+          </article>
+
+          <article class="process-card" data-reveal style="--reveal-delay:160ms">
+            <div class="process-media">
+              <img src="images/burger-truffle.jpg" alt="Gourmet burger stacked with fresh toppings and sauce" loading="lazy">
+              <span class="process-step">03</span>
+            </div>
+            <div class="process-body">
+              <h3>Sauced &amp; Stacked by Hand</h3>
+              <p>Signature harissa mayo, smoky BBQ glaze and truffle aioli — drizzled generously on house-baked brioche for perfect balance.</p>
+            </div>
+          </article>
+
+          <article class="process-card" data-reveal style="--reveal-delay:240ms">
+            <div class="process-media">
+              <img src="images/offer-combo.jpg" alt="Generous Oroujer feast served hot and ready to enjoy" loading="lazy">
+              <span class="process-step">04</span>
+            </div>
+            <div class="process-body">
+              <h3>Sealed Hot, Delivered Fast</h3>
+              <p>Insulated packaging locks in heat and crunch while our riders and trusted delivery partners race to your door.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values -->
+    <section class="section section-dark">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="eyebrow">What We Stand For</span>
+          <h2 class="section-title">Values That <em>Season</em> Everything</h2>
+          <p class="section-subtitle">Long before the grill heats up, these principles shape how we buy, cook, clean and welcome you.</p>
+        </div>
+
+        <div class="values-grid">
+          <article class="value-card" data-reveal>
+            <div class="value-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            </div>
+            <div>
+              <h3>Uncompromising Halal Integrity</h3>
+              <p>Every cut of beef and chicken is 100% certified halal with traceable suppliers. No shortcuts, no exceptions — ever.</p>
+            </div>
+          </article>
+
+          <article class="value-card" data-reveal style="--reveal-delay:80ms">
+            <div class="value-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+            </div>
+            <div>
+              <h3>Cooked to Order, Always</h3>
+              <p>We don't pre-cook patties or microwave meals. Your food hits the grill only after your order reaches our kitchen.</p>
+            </div>
+          </article>
+
+          <article class="value-card" data-reveal style="--reveal-delay:160ms">
+            <div class="value-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <h3>Hospitality Like Family</h3>
+              <p>In Morocco, feeding someone is an act of love. We treat every regular, first-timer and delivery courier with genuine warmth.</p>
+            </div>
+          </article>
+
+          <article class="value-card" data-reveal style="--reveal-delay:240ms">
+            <div class="value-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </div>
+            <div>
+              <h3>Supporting Local Producers</h3>
+              <p>From Moroccan wheat flour to fresh dairy and seasonal vegetables, we invest in local farmers and artisans first.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section class="section section-cream">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="eyebrow eyebrow-dark">Meet the Maestros</span>
+          <h2 class="section-title">The Hands Behind <em>the Flavor</em></h2>
+          <p class="section-subtitle">Led by Chef Karim and a close-knit crew of grill specialists, bakers and pastry chefs who love what they do.</p>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-card" data-reveal style="--reveal-delay:0ms">
+            <div class="team-photo">
+              <img src="images/chef-1.jpg" alt="Chef Karim Benali, Founder and Executive Chef" loading="lazy">
+            </div>
+            <div class="team-info">
+              <span class="team-role">Founder &amp; Executive Chef</span>
+              <h3 class="team-name">Karim Benali</h3>
+              <p class="team-bio">15 years behind professional grills, one legendary burger blend and a personal obsession with the perfect brioche-to-patty ratio.</p>
+            </div>
+          </article>
+
+          <article class="team-card" data-reveal style="--reveal-delay:100ms">
+            <div class="team-photo">
+              <img src="images/chef-2.jpg" alt="Chef Salma El Amrani, Pastry and Dessert Chef" loading="lazy">
+            </div>
+            <div class="team-info">
+              <span class="team-role">Head Pastry Chef</span>
+              <h3 class="team-name">Salma El Amrani</h3>
+              <p class="team-bio">Trained in French pâtisserie and Moroccan pastry traditions, Salma crafts our molten fondants, cheesecakes and signature shakes.</p>
+            </div>
+          </article>
+
+          <article class="team-card" data-reveal style="--reveal-delay:200ms">
+            <div class="team-photo">
+              <img src="images/chef-3.jpg" alt="Chef Yassine Tazi, Pizza and Tacos Master" loading="lazy">
+            </div>
+            <div class="team-info">
+              <span class="team-role">Pizza &amp; Tacos Master</span>
+              <h3 class="team-name">Yassine Tazi</h3>
+              <p class="team-bio">Guardian of our 48-hour fermented dough and golden tortilla press. If it's blistered, cheesy and crisp, Yassine made it.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Banner + CTA -->
+    <section class="section section-warm">
+      <div class="container">
+        <div class="location-banner" data-reveal>
+          <div class="location-bg">
+            <img src="images/about-interior.jpg" alt="Oroujer restaurant dining room ambiance" loading="lazy">
+          </div>
+          <div class="location-overlay"></div>
+          <div class="location-content">
+            <span class="eyebrow">Visit Our House</span>
+            <h2>Pull Up a Chair in <em>Maârif.</em></h2>
+            <p>Whether you're grabbing a quick lunch, catching up with friends over loaded tacos or ordering a late-night feast, our doors (and grill) are open late every day.</p>
+            <div class="location-meta">
+              <span>
+                <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Bd d'Anfa, Maârif, Casablanca
+              </span>
+              <span>
+                <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                Daily from 11:30 AM
+              </span>
+            </div>
+            <div class="cta-actions">
+              <a href="https://www.google.com/maps/search/?api=1&query=Maarif+Casablanca" target="_blank" rel="noopener" class="btn btn-gold btn-lg">Get Directions</a>
+              <a href="contact.html" class="btn btn-outline-light btn-lg">Contact Us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-newsletter" data-reveal>
+        <div>
+          <h3>Join the Oroujer Club</h3>
+          <p>Get secret menu drops, weekend deals &amp; 15% off your first order straight to your inbox.</p>
+        </div>
+        <div>
+          <form class="newsletter-form js-newsletter-form" novalidate>
+            <input type="email" name="email" placeholder="Your email address" aria-label="Email address" required>
+            <button type="submit" class="btn btn-gold">
+              Subscribe
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </form>
+          <p class="newsletter-msg" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="brand" aria-label="OROUJER Snack House">
+            <span class="brand-mark">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16a1 1 0 0 0 1-1 7 7 0 0 0-14 0 1 1 0 0 0 1 1z"/><path d="M3 14h18"/><path d="M4 17h16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/></svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">OROUJER</span>
+              <span class="brand-tagline">Snack House</span>
+            </span>
+          </a>
+          <p>Casablanca's artisan snack house in Maârif. Smashed-to-order burgers, golden French tacos, wood-fired pizzas and homemade desserts — 100% halal, always fresh.</p>
+          <div class="social-links">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener" class="social-link" aria-label="TikTok">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4c.5 2.5 2.5 4.5 5 5"/></svg>
+            </a>
+            <a href="https://wa.me/212661234567" target="_blank" rel="noopener" class="social-link" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Explore</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Full Menu</a>
+            <a href="index.html#offers">Special Offers</a>
+            <a href="about.html">Our Story</a>
+            <a href="contact.html">Contact &amp; FAQ</a>
+            <a href="cart.html">Your Cart</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Our Menu</h4>
+          <div class="footer-links">
+            <a href="menu.html#burgers">Burgers</a>
+            <a href="menu.html#tacos">Tacos</a>
+            <a href="menu.html#pizza">Pizza</a>
+            <a href="menu.html#sandwiches">Sandwiches</a>
+            <a href="menu.html#panini">Panini</a>
+            <a href="menu.html#drinks">Drinks</a>
+            <a href="menu.html#desserts">Desserts</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Visit or Order</h4>
+          <div class="footer-contact-list">
+            <span class="footer-contact-item">
+              <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Bd d'Anfa, Maârif, Casablanca, Morocco
+            </span>
+            <a href="tel:+212661234567" class="footer-contact-item">
+              <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              +212 6 61 23 45 67
+            </a>
+            <a href="mailto:hello@oroujer.ma" class="footer-contact-item">
+              <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              hello@oroujer.ma
+            </a>
+            <div class="footer-contact-item">
+              <svg class="icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <div>
+                <div>Daily 11:30 AM – Midnight</div>
+                <div>Fri – Sun until 1:00 AM</div>
+                <div class="open-status" data-open-status><span class="open-status-text">Open Now</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 OROUJER Snack House. Crafted with passion in Casablanca.</p>
+        <div class="footer-bottom-links">
+          <a href="menu.html">Order Online</a>
+          <a href="about.html">Halal Kitchen</a>
+          <a href="contact.html">FAQ</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/whatsapp.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
